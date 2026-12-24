@@ -1,4 +1,5 @@
 # CouCouMTL
+🏆 **Winner, "Coup de cœur de Montréal" Special Prize, AMC 2026 (ÉTS)**
 
 **Ask. Get help. Say coucou.**
 A neighbour-to-neighbour help app for Montréal that connects **elders and newcomers** with **volunteers**: in any language, matched by skills, meeting safely in public places.
