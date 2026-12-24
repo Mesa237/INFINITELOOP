@@ -65,6 +65,6 @@ website/            Showcase site and live room page
 InfiniteLoop: 4 students, Montréal.
 
 - **Pinar Usta** ([@fpinaru](https://github.com/fpinaru)): showcase website, React Native screens, AI post writer, volunteer matching, English/French interface 
-- **Xue**: ...
-- **Elfy**: ...
-- **Yiyu**: ...
+- **Xue**: teammates, contributions to be added
+- **Elfy**: teammates, contributions to be added
+- **Yiyu**: teammates, contributions to be added
