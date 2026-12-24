@@ -1,4 +1,5 @@
 # CouCouMTL
+
 🏆 **Winner, "Coup de cœur de Montréal" Special Prize, AMC 2026 (ÉTS)**
 
 **Ask. Get help. Say coucou.**
@@ -6,8 +7,7 @@ A neighbour-to-neighbour help app for Montréal that connects **elders and newco
 
 Built by **Team InfiniteLoop** for the Montréal hackathon (theme: build something for the community and the city).
 
-- Showcase site: https://coucoumtl.vercel.app
-- Pitch deck: in the hackathon OneDrive folder
+**[See the live site](https://coucoumtl.vercel.app)**
 
 ---
 
@@ -64,7 +64,7 @@ website/            Showcase site and live room page
 ## Team
 InfiniteLoop: 4 students, Montréal.
 
-- **Pinar Usta** ([@fpinaru](https://github.com/fpinaru)): showcase website, React Native screens, AI post writer, volunteer matching, English/French interface 
-- **Xue**: teammates, contributions to be added
-- **Elfy**: teammates, contributions to be added
-- **Yiyu**: teammates, contributions to be added
+- **Pinar Usta** ([@fpinaru](https://github.com/fpinaru)): showcase website, React Native screens, AI post writer, volunteer matching, English/French interface
+- **Xue**
+- **Elfy**
+- **Yiyu**
